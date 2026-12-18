@@ -6,4 +6,4 @@ Document retry configuration
 
 ## Updated
 
-2026-12-17 23:16:13 UTC
+2026-12-18 23:14:26 UTC
